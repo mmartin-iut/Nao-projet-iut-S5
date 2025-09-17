@@ -90,7 +90,7 @@ def main(session):
         # motion_service.moveToward(0.5, 0.0, 0.0, [["Frequency", 1.0]])
         # time.sleep(10)
         # motion_service.stopMove()
-
+127.16.1.164
         # # Marcher derriere
         # motion_service.moveToward(-0.5, 0.0, 0.0, [["Frequency", 1.0]])
         # motion_service.stopMove()
